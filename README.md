@@ -1,4 +1,9 @@
-# README
+# nc-web-frontend
+
+> [!WARNING]
+> **Deprecated.** This repo has been replaced by [nc_web-ui](https://github.com/steichert/nc_web-ui). New features and fixes belong there.
+>
+> Its backend, [nc-web-backend](https://github.com/steichert/nc-web-backend), is also deprecated in favour of [nc_api](https://github.com/steichert/nc_api). It still runs in prod, and a weekly job syncs its database with the nc_api prod database.
 
 Welcome to the New Creation Angular Frontend repository! 
 
